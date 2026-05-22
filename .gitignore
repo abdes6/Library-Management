@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.sln.ide/
+*.user
+*.suo
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.recipe
+*.tlog/
+*.log
+x64/
+Debug/
+Release/
+Win32/
